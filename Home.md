@@ -1,4 +1,4 @@
-##What is ResetVault?
+## What is ResetVault?
 
 ResetVault is a powerful Minecraft plugin designed for reset-based servers that allows players to securely store items that persist through world wipes and seasonal resets.
 
