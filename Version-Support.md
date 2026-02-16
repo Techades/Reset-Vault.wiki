@@ -4,9 +4,9 @@ Nexo aims to support the latest releases of Minecraft as soon as possible. Below
 
 | Version                      | Status                                                       |
 | ---------------------------- | ------------------------------------------------------------ |
-| 1.21.11                      | :white\_check\_mark: [**Supported**](#user-content-fn-1)[^1] |
-| 1.21.9-1.21.10               | :white\_check\_mark: [**Supported**](#user-content-fn-2)[^2] |
-| 1.21.7-1.21.8                | :white\_check\_mark: [**Supported**](#user-content-fn-3)[^3] |
+| 1.21.11                      | :white\_check\_mark: **Supported** |
+| 1.21.9-1.21.10               | :white\_check\_mark: **Supported** |
+| 1.21.7-1.21.8                | :white\_check\_mark: **Supported** |
 | 1.21.5                       | :white\_check\_mark: **Supported**                           |
 | 1.21.4                       | :white\_check\_mark: **Supported**                           |
 | 1.21.3                       | :white\_check\_mark: **Supported**                           |
