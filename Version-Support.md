@@ -10,9 +10,9 @@ Nexo aims to support the latest releases of Minecraft as soon as possible. Below
 | 1.21.3                       | :white\_check\_mark: **Supported**                           |
 | 1.21.1                       | :white\_check\_mark: **Supported**                           |
 |                              |                                                              |
-| 1.20.4, 1.20.6               | :warning: [**Unsupported**](#user-content-fn-4)[^4]          |
+| 1.20.4, 1.20.6               | :warning: **Unsupported**         |
 |                              |                                                              |
-| 1.20.5, 1.21, 1.21.2, 1.21.6 | :octagonal\_sign: [**Unsupported**](#user-content-fn-5)[^5]  |
+| 1.20.5, 1.21, 1.21.2, 1.21.6 | :warning: **Unsupported**  |
 
 [^1]: Nexo 1.16+
 
