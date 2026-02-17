@@ -1,4 +1,4 @@
-Nexo aims to support the latest releases of Minecraft as soon as possible. Below is a detailed list of which server-versions Nexo currently supports.
+Reset Vault aims to support the latest releases of Minecraft as soon as possible. Below is a detailed list of which server-versions Reset Vault currently supports.
 
 | Version                      | Status                                                       |
 | ---------------------------- | ------------------------------------------------------------ |
