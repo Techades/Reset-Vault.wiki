@@ -1,5 +1,3 @@
-# Version Support
-
 Nexo aims to support the latest releases of Minecraft as soon as possible. Below is a detailed list of which server-versions Nexo currently supports.
 
 | Version                      | Status                                                       |
