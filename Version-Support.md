@@ -9,7 +9,5 @@ Nexo aims to support the latest releases of Minecraft as soon as possible. Below
 | 1.21.4                       | :white\_check\_mark: **Supported**                           |
 | 1.21.3                       | :white\_check\_mark: **Supported**                           |
 | 1.21.1                       | :white\_check\_mark: **Supported**                           |
-|                              |                                                              |
 | 1.20 Below            | :warning: **Unsupported**         |
-|                              |                                                              |
 
